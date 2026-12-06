@@ -1,6 +1,6 @@
 cask "edgedock" do
-  version "1.0"
-  sha256 "5e92162ca2d8250cd83c802015d7e9e4c6c491949a37cbe8b70ed825f82337a1"
+  version "1.1"
+  sha256 "9f51b62efc7b94a8ea0fe042d4c9c8d163ede9c38cade1c7e69e64ba01aa37c1"
 
   url "https://github.com/MacSolutionNerd/EdgeDock/releases/download/v#{version}/EdgeDock.zip"
   name "EdgeDock"
