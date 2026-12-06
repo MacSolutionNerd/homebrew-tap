@@ -4,11 +4,11 @@ Free macOS tools by [MacSolutionNerd](https://github.com/MacSolutionNerd).
 
 ```bash
 brew tap macsolutionnerd/tap
-brew trust macsolutionnerd/tap
+brew trust --cask macsolutionnerd/tap/edgedock
 brew install --cask edgedock
 ```
 
-Recent Homebrew versions ask you to trust a tap before installing from it; that's the middle line.
+Recent Homebrew versions ask you to trust an app from a third-party tap before installing it; that's the middle line, and it trusts EdgeDock only.
 
 | Cask | What it is |
 |---|---|
