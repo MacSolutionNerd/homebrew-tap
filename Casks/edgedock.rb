@@ -7,7 +7,7 @@ cask "edgedock" do
   desc "Copy of the side Dock for the screens the real Dock doesn't reach"
   homepage "https://macsolutionnerd.github.io/EdgeDock/"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "EdgeDock.app"
 
